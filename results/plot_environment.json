@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "scope": "Local plotting of downloaded Colab inference outputs."
+}

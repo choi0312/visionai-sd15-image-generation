@@ -1,0 +1,137 @@
+{
+  "conditions": [
+    {
+      "id": "A",
+      "prompt": "basic",
+      "steps": 10,
+      "guidance": 7.5,
+      "n": 3,
+      "clip_cosine_mean": 0.26438534756501514,
+      "clip_cosine_sample_sd": 0.055273991754433226,
+      "seconds_mean": 2.2326744596666495,
+      "seconds_sample_sd": 0.05062083744691474
+    },
+    {
+      "id": "B",
+      "prompt": "basic",
+      "steps": 30,
+      "guidance": 7.5,
+      "n": 3,
+      "clip_cosine_mean": 0.3030388355255127,
+      "clip_cosine_sample_sd": 0.03649737476574019,
+      "seconds_mean": 6.394851683666654,
+      "seconds_sample_sd": 0.18280908050769698
+    },
+    {
+      "id": "C",
+      "prompt": "detailed",
+      "steps": 10,
+      "guidance": 7.5,
+      "n": 3,
+      "clip_cosine_mean": 0.34239278237024945,
+      "clip_cosine_sample_sd": 0.014456951914386923,
+      "seconds_mean": 2.2427935553333405,
+      "seconds_sample_sd": 0.05655207741767529
+    },
+    {
+      "id": "D",
+      "prompt": "detailed",
+      "steps": 30,
+      "guidance": 7.5,
+      "n": 3,
+      "clip_cosine_mean": 0.3752589523792267,
+      "clip_cosine_sample_sd": 0.00983331481970947,
+      "seconds_mean": 6.305764678000021,
+      "seconds_sample_sd": 0.0796935453385618
+    },
+    {
+      "id": "E",
+      "prompt": "detailed",
+      "steps": 30,
+      "guidance": 3.0,
+      "n": 3,
+      "clip_cosine_mean": 0.3499174416065216,
+      "clip_cosine_sample_sd": 0.01784616638912753,
+      "seconds_mean": 6.290103912999996,
+      "seconds_sample_sd": 0.15631998376777834
+    }
+  ],
+  "paired_cosine_differences": {
+    "detail_minus_basic_10": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "differences": [
+        0.1256490796804428,
+        0.09919682145118713,
+        0.009176403284072876
+      ],
+      "mean_difference": 0.07800743480523427,
+      "positive_count": 3
+    },
+    "detail_minus_basic_30": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "differences": [
+        0.101991206407547,
+        0.07385921478271484,
+        0.04080992937088013
+      ],
+      "mean_difference": 0.07222011685371399,
+      "positive_count": 3
+    },
+    "steps30_minus10_basic": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "differences": [
+        0.04083241522312164,
+        0.05936843156814575,
+        0.01575961709022522
+      ],
+      "mean_difference": 0.038653487960497536,
+      "positive_count": 3
+    },
+    "steps30_minus10_detailed": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "differences": [
+        0.01717454195022583,
+        0.03403082489967346,
+        0.04739314317703247
+      ],
+      "mean_difference": 0.03286617000897726,
+      "positive_count": 3
+    },
+    "guidance7p5_minus3_detailed30": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "differences": [
+        0.008698463439941406,
+        0.03361073136329651,
+        0.03371533751487732
+      ],
+      "mean_difference": 0.025341510772705078,
+      "positive_count": 3
+    }
+  },
+  "metric": "Raw fixed-brief CLIP ViT-B/32 cosine, range -1 to 1; no rescaling or probability interpretation.",
+  "n_primary_outputs": 15,
+  "n_seeds_per_condition": 3,
+  "replay_excluded": true,
+  "sample_sd_ddof": 1,
+  "scope": "One mug brief, two prompts, one checkpoint and three matched seeds; no population significance, FID/IS or formal human-rating study."
+}

@@ -1,0 +1,71 @@
+{
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "precision": "float16",
+  "resolution": [
+    512,
+    512
+  ],
+  "batch_size": 1,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "prompts": {
+    "basic": "a ceramic mug",
+    "detailed": "a product photograph of a single matte red ceramic mug with one handle, centered on a plain white background, soft studio lighting"
+  },
+  "conditions": [
+    {
+      "id": "A",
+      "prompt": "basic",
+      "steps": 10,
+      "guidance": 7.5
+    },
+    {
+      "id": "B",
+      "prompt": "basic",
+      "steps": 30,
+      "guidance": 7.5
+    },
+    {
+      "id": "C",
+      "prompt": "detailed",
+      "steps": 10,
+      "guidance": 7.5
+    },
+    {
+      "id": "D",
+      "prompt": "detailed",
+      "steps": 30,
+      "guidance": 7.5
+    },
+    {
+      "id": "E",
+      "prompt": "detailed",
+      "steps": 30,
+      "guidance": 3.0
+    }
+  ],
+  "negative_prompt": "",
+  "scheduler": "DDIMScheduler from checkpoint configuration",
+  "eta": 0.0,
+  "noise": "CPU float32 torch.randn with a fresh torch.Generator seeded separately for each seed; cast to float16; identical cached latent cloned into every condition with that seed.",
+  "execution_order": "15 jobs shuffled with Python random.Random(314159); one 2-step warmup excluded; one D/seed42 replay excluded from condition aggregates.",
+  "replay": "Same device/dtype/model/settings/initial latent; compare raw RGB pixels; callback snapshots do not modify the sampled tensor.",
+  "trajectory": "Replay D seed42: decode actual latents at initial noise and after 10,20,30 DDIM updates; these are VAE decodes of noisy latents, not clean-image predictions or a training curve.",
+  "evaluation": {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "dtype": "float32",
+    "target": "A product photograph of a single red ceramic mug on a white background.",
+    "metric": "Raw cosine between L2-normalized CLIP image/text embeddings; no logit_scale, no x100, no x2.5, no clipping; theoretical range -1 to 1.",
+    "scope": "Same fixed brief for all images. Basic prompt omits red/white requirements; detailed prompt adds these requirements, so comparison tests brief specification, not synonymous rephrasing. Not accuracy, probability, aesthetic quality or full human evaluation."
+  },
+  "training": {
+    "gradient_updates": 0,
+    "external_input_images": 0,
+    "FID_IS": "Not computed: only 15 primary outputs and no matched real-image reference distribution."
+  }
+}

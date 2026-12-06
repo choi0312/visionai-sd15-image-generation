@@ -1,0 +1,38 @@
+{
+  "main_grid": {
+    "conditions": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "seed": 42,
+    "rule": "Seed42 selected in the initial protocol, not chosen by scores."
+  },
+  "seed_strip": {
+    "condition": "D",
+    "seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "guidance_examples": {
+    "conditions": [
+      "D",
+      "E"
+    ],
+    "seed": 42
+  },
+  "trajectory": {
+    "condition": "D",
+    "seed": 42,
+    "completed_updates": [
+      0,
+      10,
+      20,
+      30
+    ]
+  },
+  "all_primary_outputs": "All 15 primary images are included; replay and warmup excluded from condition means."
+}

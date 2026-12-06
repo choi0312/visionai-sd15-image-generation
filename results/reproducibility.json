@@ -1,0 +1,12 @@
+{
+  "condition": "D",
+  "seed": 42,
+  "pixel_identical": true,
+  "pixel_mae_0_255": 0.0,
+  "max_channel_abs_error": 0,
+  "changed_channels": 0,
+  "original_pixel_sha256": "0b7e514eb1594b30774b8bcb07c0bc4682072db42ffa36359bf8a67a1b5f325a",
+  "replay_pixel_sha256": "0b7e514eb1594b30774b8bcb07c0bc4682072db42ffa36359bf8a67a1b5f325a",
+  "replay_png_sha256": "cf7f7c245de20b4c445d5c580afe6f9a250f2ed7bef3739c13bfa58e6d2c55b8",
+  "nsfw_flag": false
+}

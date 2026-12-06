@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "max_independent_cosine_abs_error": 7.448998740056112e-08,
+  "replay_pixel_identical": true,
+  "checks": [
+    "15 primary outputs; 5 conditions x 3 seeds",
+    "same initial latent bytes for every matched seed",
+    "15 full 512x512 PNG and pixel hashes",
+    "CLIP cosine via independent float64 math.fsum dot/norm arithmetic",
+    "means and sample SD via Python statistics",
+    "replay RGB equality/MAE/max difference",
+    "trajectory initial latent and final decode consistency",
+    "safety-check flag counts and zero gradient updates"
+  ],
+  "sha256": {
+    "generations.json": "f11bba45a010da7e42cf79add7403df02d3e6eb8f9060f87e29862653de14114",
+    "clip_features.npz": "0fe71406dec30a7807b6e4e02e149b0be828017bb3b35956b3e5b015da4804ef",
+    "initial_latents.npz": "dfd9bc6d6a90f1af46f5e46abffa66a1c8c30be1f81274ffe24efef0c91fc0ab",
+    "trajectory_latents.npz": "e8c052f9afb0a1479035d8d6e55203ec48ed868c5000a3d61878f0215d871550",
+    "metrics.json": "fe4bc0031453660e8b356a96aad70036f7f1b4e18004ae9b8fa03aab61af3494"
+  }
+}

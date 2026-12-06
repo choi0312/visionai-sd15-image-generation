@@ -1,0 +1,11 @@
+{
+  "execution_date": "2026-12-06",
+  "runtime": "Google Colab CLI 0.8.0, allocated Tesla T4, fresh Python subprocess, captured stdout, downloaded result archive, stopped runtime and confirmed no active sessions.",
+  "inference_source_sha256": "e74b7abc7d7c32f7e240c26aad713b9711665cd7c3b2172a50de080470ad29de",
+  "uploaded_archive_sha256": "7fef017d601995d8dbed02692ad7618fa9cfdf05ede8862bac6e30aa26fb3376",
+  "downloaded_result_archive_sha256": "1030739ed20b0c97d467e900f125c8ac2e3681d49d5862df86e726926d8a7372",
+  "primary_outputs": 15,
+  "replays_excluded": 1,
+  "warmups_excluded": 1,
+  "gradient_updates": 0
+}

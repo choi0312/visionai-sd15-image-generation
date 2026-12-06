@@ -1,0 +1,39 @@
+{
+  "gpu": "Tesla T4",
+  "gpu_total_bytes": 15637086208,
+  "cuda": "13.0",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "diffusers": "0.35.1",
+    "transformers": "4.57.1",
+    "accelerate": "1.11.0",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.4.6",
+    "Pillow": "11.3.0"
+  },
+  "precision_generation": "float16",
+  "precision_clip_evaluation": "float32",
+  "batch_size_generation": 1,
+  "tf32": false,
+  "deterministic_algorithms": true,
+  "attention_processor": "AttnProcessor eager bmm, no xformers/flash attention",
+  "component_parameters": {
+    "unet": 859520964,
+    "vae": 83653863,
+    "text_encoder": 123060480,
+    "safety_checker": 303981588
+  },
+  "clip_parameters": 151277313,
+  "generation_max_cuda_allocated_bytes": 3932497408,
+  "timing_scope": "Synchronized whole pipeline: text encoding, denoising, VAE decode, safety checking and PIL postprocess; excludes PNG saving, loading/download, CLIP evaluation, replay and trajectory rendering. One observation per condition/seed after one 2-step warmup; job order shuffled.",
+  "n_primary_generations": 15,
+  "n_replays": 1,
+  "n_warmups_excluded": 1,
+  "safety_checker_enabled": true,
+  "primary_flagged_count": 0,
+  "grad_updates": 0
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "condition": "C",
+    "seed": 42
+  },
+  {
+    "condition": "A",
+    "seed": 2026
+  },
+  {
+    "condition": "E",
+    "seed": 2026
+  },
+  {
+    "condition": "A",
+    "seed": 42
+  },
+  {
+    "condition": "B",
+    "seed": 2026
+  },
+  {
+    "condition": "D",
+    "seed": 123
+  },
+  {
+    "condition": "C",
+    "seed": 123
+  },
+  {
+    "condition": "C",
+    "seed": 2026
+  },
+  {
+    "condition": "E",
+    "seed": 42
+  },
+  {
+    "condition": "D",
+    "seed": 42
+  },
+  {
+    "condition": "D",
+    "seed": 2026
+  },
+  {
+    "condition": "A",
+    "seed": 123
+  },
+  {
+    "condition": "E",
+    "seed": 123
+  },
+  {
+    "condition": "B",
+    "seed": 123
+  },
+  {
+    "condition": "B",
+    "seed": 42
+  }
+]
